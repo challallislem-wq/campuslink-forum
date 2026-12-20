@@ -27,3 +27,11 @@ main {
 section {
   margin-bottom: 32px;
 }
+
+.stand {
+  background: #f0f4ff;
+  border-left: 4px solid #1a3a8f;
+  border-radius: 6px;
+  padding: 8px 16px;
+  margin-bottom: 12px;
+}
